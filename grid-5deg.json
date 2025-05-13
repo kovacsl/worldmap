@@ -1,0 +1,7562 @@
+[
+  {
+    "lon": -177.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -177.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -177.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -177.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -177.5,
+    "lat": -42.5,
+    "tz": "Pacific/Chatham"
+  },
+  {
+    "lon": -177.5,
+    "lat": -32.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -177.5,
+    "lat": -27.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -177.5,
+    "lat": -22.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -177.5,
+    "lat": -17.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -177.5,
+    "lat": -12.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -177.5,
+    "lat": -7.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -177.5,
+    "lat": 27.5,
+    "tz": "Pacific/Pago_Pago"
+  },
+  {
+    "lon": -177.5,
+    "lat": 52.5,
+    "tz": "America/Adak"
+  },
+  {
+    "lon": -177.5,
+    "lat": 62.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -177.5,
+    "lat": 67.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -177.5,
+    "lat": 72.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -172.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -172.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -172.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -172.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -172.5,
+    "lat": -22.5,
+    "tz": "Pacific/Tongatapu"
+  },
+  {
+    "lon": -172.5,
+    "lat": -17.5,
+    "tz": "Pacific/Pago_Pago"
+  },
+  {
+    "lon": -172.5,
+    "lat": -12.5,
+    "tz": "Pacific/Pago_Pago"
+  },
+  {
+    "lon": -172.5,
+    "lat": -7.5,
+    "tz": "Pacific/Tongatapu"
+  },
+  {
+    "lon": -172.5,
+    "lat": -2.5,
+    "tz": "Pacific/Tongatapu"
+  },
+  {
+    "lon": -172.5,
+    "lat": 27.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -172.5,
+    "lat": 52.5,
+    "tz": "America/Adak"
+  },
+  {
+    "lon": -172.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -172.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -172.5,
+    "lat": 67.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -172.5,
+    "lat": 72.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": -167.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -167.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -167.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -167.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -167.5,
+    "lat": -17.5,
+    "tz": "Pacific/Pago_Pago"
+  },
+  {
+    "lon": -167.5,
+    "lat": -12.5,
+    "tz": "Pacific/Pago_Pago"
+  },
+  {
+    "lon": -167.5,
+    "lat": 17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -167.5,
+    "lat": 22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -167.5,
+    "lat": 27.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -167.5,
+    "lat": 52.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -167.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -167.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -167.5,
+    "lat": 67.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -162.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -162.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -162.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -162.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -162.5,
+    "lat": -22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -162.5,
+    "lat": -17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -162.5,
+    "lat": -12.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -162.5,
+    "lat": -7.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -162.5,
+    "lat": 2.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -162.5,
+    "lat": 22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -162.5,
+    "lat": 52.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -162.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -162.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -162.5,
+    "lat": 67.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -162.5,
+    "lat": 72.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -157.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -157.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -157.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -157.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -157.5,
+    "lat": -22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -157.5,
+    "lat": -17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -157.5,
+    "lat": -7.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -157.5,
+    "lat": -2.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -157.5,
+    "lat": 2.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -157.5,
+    "lat": 17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -157.5,
+    "lat": 22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -157.5,
+    "lat": 52.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -157.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -157.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -157.5,
+    "lat": 67.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -157.5,
+    "lat": 72.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -152.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -152.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -152.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -152.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -152.5,
+    "lat": -22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -152.5,
+    "lat": -17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -152.5,
+    "lat": -12.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -152.5,
+    "lat": -7.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -152.5,
+    "lat": -2.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -152.5,
+    "lat": 17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -152.5,
+    "lat": 22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -152.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -152.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -152.5,
+    "lat": 67.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -152.5,
+    "lat": 72.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -147.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -147.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -147.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -147.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -147.5,
+    "lat": -22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -147.5,
+    "lat": -17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -147.5,
+    "lat": -12.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -147.5,
+    "lat": -7.5,
+    "tz": "Pacific/Kiritimati"
+  },
+  {
+    "lon": -147.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -147.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -147.5,
+    "lat": 67.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -147.5,
+    "lat": 72.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -142.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -142.5,
+    "lat": -27.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -142.5,
+    "lat": -22.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -142.5,
+    "lat": -17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -142.5,
+    "lat": -12.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -142.5,
+    "lat": -7.5,
+    "tz": "Pacific/Marquesas"
+  },
+  {
+    "lon": -142.5,
+    "lat": 57.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -142.5,
+    "lat": 62.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -142.5,
+    "lat": 67.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -142.5,
+    "lat": 72.5,
+    "tz": "America/Anchorage"
+  },
+  {
+    "lon": -137.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -137.5,
+    "lat": -22.5,
+    "tz": "Pacific/Gambier"
+  },
+  {
+    "lon": -137.5,
+    "lat": -17.5,
+    "tz": "Pacific/Honolulu"
+  },
+  {
+    "lon": -137.5,
+    "lat": -12.5,
+    "tz": "Pacific/Marquesas"
+  },
+  {
+    "lon": -137.5,
+    "lat": -7.5,
+    "tz": "Pacific/Marquesas"
+  },
+  {
+    "lon": -137.5,
+    "lat": 57.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -137.5,
+    "lat": 62.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -137.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -132.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -132.5,
+    "lat": -27.5,
+    "tz": "Pacific/Pitcairn"
+  },
+  {
+    "lon": -132.5,
+    "lat": -22.5,
+    "tz": "Pacific/Gambier"
+  },
+  {
+    "lon": -132.5,
+    "lat": 52.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -132.5,
+    "lat": 57.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -132.5,
+    "lat": 62.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -132.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -132.5,
+    "lat": 72.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -127.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -127.5,
+    "lat": -27.5,
+    "tz": "Pacific/Pitcairn"
+  },
+  {
+    "lon": -127.5,
+    "lat": -22.5,
+    "tz": "Pacific/Pitcairn"
+  },
+  {
+    "lon": -127.5,
+    "lat": 47.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -127.5,
+    "lat": 52.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -127.5,
+    "lat": 57.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -127.5,
+    "lat": 62.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -127.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -127.5,
+    "lat": 72.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -122.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -122.5,
+    "lat": -22.5,
+    "tz": "Pacific/Pitcairn"
+  },
+  {
+    "lon": -122.5,
+    "lat": 32.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -122.5,
+    "lat": 37.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -122.5,
+    "lat": 42.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -122.5,
+    "lat": 47.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -122.5,
+    "lat": 52.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -122.5,
+    "lat": 57.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -122.5,
+    "lat": 62.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -122.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -122.5,
+    "lat": 72.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -122.5,
+    "lat": 77.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -117.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -117.5,
+    "lat": 22.5,
+    "tz": "America/Phoenix"
+  },
+  {
+    "lon": -117.5,
+    "lat": 27.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -117.5,
+    "lat": 32.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -117.5,
+    "lat": 37.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -117.5,
+    "lat": 42.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -117.5,
+    "lat": 47.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -117.5,
+    "lat": 52.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -117.5,
+    "lat": 57.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -117.5,
+    "lat": 62.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -117.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -117.5,
+    "lat": 72.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -117.5,
+    "lat": 77.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -112.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -112.5,
+    "lat": 17.5,
+    "tz": "America/Phoenix"
+  },
+  {
+    "lon": -112.5,
+    "lat": 22.5,
+    "tz": "America/Phoenix"
+  },
+  {
+    "lon": -112.5,
+    "lat": 27.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -112.5,
+    "lat": 32.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -112.5,
+    "lat": 37.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -112.5,
+    "lat": 42.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -112.5,
+    "lat": 47.5,
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "lon": -112.5,
+    "lat": 52.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -112.5,
+    "lat": 57.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -112.5,
+    "lat": 62.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -112.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -112.5,
+    "lat": 72.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -112.5,
+    "lat": 77.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -107.5,
+    "lat": -27.5,
+    "tz": "Pacific/Easter"
+  },
+  {
+    "lon": -107.5,
+    "lat": 17.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -107.5,
+    "lat": 22.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -107.5,
+    "lat": 27.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -107.5,
+    "lat": 32.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -107.5,
+    "lat": 37.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 42.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 47.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 52.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 57.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 62.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 67.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 72.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -107.5,
+    "lat": 77.5,
+    "tz": "America/Denver"
+  },
+  {
+    "lon": -102.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -102.5,
+    "lat": 17.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -102.5,
+    "lat": 22.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -102.5,
+    "lat": 27.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 32.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 37.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 42.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 47.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 52.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 57.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 62.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 67.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 72.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 77.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -102.5,
+    "lat": 82.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -97.5,
+    "lat": 17.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -97.5,
+    "lat": 22.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 27.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 32.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 37.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 42.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 47.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 52.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 57.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 62.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 67.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 72.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 77.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -97.5,
+    "lat": 82.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -92.5,
+    "lat": -2.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -92.5,
+    "lat": 2.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -92.5,
+    "lat": 12.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -92.5,
+    "lat": 17.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -92.5,
+    "lat": 22.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -92.5,
+    "lat": 27.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 32.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 37.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 42.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 47.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 52.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 57.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 62.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 67.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 72.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 77.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -92.5,
+    "lat": 82.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -87.5,
+    "lat": -2.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -87.5,
+    "lat": 2.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -87.5,
+    "lat": 7.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -87.5,
+    "lat": 12.5,
+    "tz": "America/Mexico_City"
+  },
+  {
+    "lon": -87.5,
+    "lat": 17.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -87.5,
+    "lat": 22.5,
+    "tz": "America/Havana"
+  },
+  {
+    "lon": -87.5,
+    "lat": 27.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 32.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 37.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 42.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 47.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 52.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 57.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 62.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 67.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 72.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 77.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -87.5,
+    "lat": 82.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -82.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -82.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -82.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -82.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -82.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -82.5,
+    "lat": -32.5,
+    "tz": "America/Santiago"
+  },
+  {
+    "lon": -82.5,
+    "lat": -27.5,
+    "tz": "America/Santiago"
+  },
+  {
+    "lon": -82.5,
+    "lat": -12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": -7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": -2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 17.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 22.5,
+    "tz": "America/Havana"
+  },
+  {
+    "lon": -82.5,
+    "lat": 27.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -82.5,
+    "lat": 32.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -82.5,
+    "lat": 37.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -82.5,
+    "lat": 42.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -82.5,
+    "lat": 47.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -82.5,
+    "lat": 52.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -82.5,
+    "lat": 57.5,
+    "tz": "America/Chicago"
+  },
+  {
+    "lon": -82.5,
+    "lat": 62.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 67.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -82.5,
+    "lat": 72.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -82.5,
+    "lat": 77.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -82.5,
+    "lat": 82.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -77.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -52.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -47.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -42.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -77.5,
+    "lat": -32.5,
+    "tz": "America/Santiago"
+  },
+  {
+    "lon": -77.5,
+    "lat": -27.5,
+    "tz": "America/Santiago"
+  },
+  {
+    "lon": -77.5,
+    "lat": -17.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": -12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": -7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": -2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": 2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": 7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": 12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -77.5,
+    "lat": 17.5,
+    "tz": "America/Havana"
+  },
+  {
+    "lon": -77.5,
+    "lat": 22.5,
+    "tz": "America/Havana"
+  },
+  {
+    "lon": -77.5,
+    "lat": 27.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 32.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 37.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 42.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 47.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 52.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 57.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 62.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 67.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 72.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 77.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -77.5,
+    "lat": 82.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -72.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -57.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -52.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -47.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -42.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -37.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -32.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -27.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -72.5,
+    "lat": -22.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": -17.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": -12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": -7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": -2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": 2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": 7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": 12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -72.5,
+    "lat": 17.5,
+    "tz": "America/Havana"
+  },
+  {
+    "lon": -72.5,
+    "lat": 22.5,
+    "tz": "America/Havana"
+  },
+  {
+    "lon": -72.5,
+    "lat": 37.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 42.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 47.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 52.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 57.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 62.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 67.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 72.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -72.5,
+    "lat": 77.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -72.5,
+    "lat": 82.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -67.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -67.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -62.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -57.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -52.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -47.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -42.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -37.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -32.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -27.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -67.5,
+    "lat": -17.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -67.5,
+    "lat": -12.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -67.5,
+    "lat": -7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -67.5,
+    "lat": -2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -67.5,
+    "lat": 2.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -67.5,
+    "lat": 7.5,
+    "tz": "America/Lima"
+  },
+  {
+    "lon": -67.5,
+    "lat": 12.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -67.5,
+    "lat": 17.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -67.5,
+    "lat": 22.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -67.5,
+    "lat": 32.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -67.5,
+    "lat": 42.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -67.5,
+    "lat": 47.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -67.5,
+    "lat": 52.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -67.5,
+    "lat": 57.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -67.5,
+    "lat": 62.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -67.5,
+    "lat": 67.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -67.5,
+    "lat": 72.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -67.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -67.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -62.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -62.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -62.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -57.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -52.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -42.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -37.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -32.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -27.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -17.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -62.5,
+    "lat": -12.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": -7.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": -2.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": 2.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": 7.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": 12.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": 17.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -62.5,
+    "lat": 32.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -62.5,
+    "lat": 42.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -62.5,
+    "lat": 47.5,
+    "tz": "America/St_Johns"
+  },
+  {
+    "lon": -62.5,
+    "lat": 52.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -62.5,
+    "lat": 57.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -62.5,
+    "lat": 62.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -62.5,
+    "lat": 67.5,
+    "tz": "America/New_York"
+  },
+  {
+    "lon": -62.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -62.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -57.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -57.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -62.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -52.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -37.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -32.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -27.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -17.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -12.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -57.5,
+    "lat": -7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": -2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": 2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": 7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -57.5,
+    "lat": 12.5,
+    "tz": "America/Caracas"
+  },
+  {
+    "lon": -57.5,
+    "lat": 42.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -57.5,
+    "lat": 47.5,
+    "tz": "America/Miquelon"
+  },
+  {
+    "lon": -57.5,
+    "lat": 52.5,
+    "tz": "America/St_Johns"
+  },
+  {
+    "lon": -57.5,
+    "lat": 57.5,
+    "tz": "America/Halifax"
+  },
+  {
+    "lon": -57.5,
+    "lat": 67.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -57.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -57.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -57.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -52.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -52.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -67.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -62.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -37.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -32.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -27.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -17.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -12.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": -2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": 2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": 7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -52.5,
+    "lat": 47.5,
+    "tz": "America/St_Johns"
+  },
+  {
+    "lon": -52.5,
+    "lat": 52.5,
+    "tz": "America/St_Johns"
+  },
+  {
+    "lon": -52.5,
+    "lat": 62.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -52.5,
+    "lat": 67.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -52.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -52.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -52.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -47.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -47.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -62.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -57.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -32.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -27.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -17.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -12.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": -2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": 2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -47.5,
+    "lat": 57.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -47.5,
+    "lat": 62.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -47.5,
+    "lat": 67.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -47.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -47.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -47.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -42.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -42.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -62.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -57.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -52.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -42.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -17.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -12.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": -2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -42.5,
+    "lat": 57.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -42.5,
+    "lat": 62.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -42.5,
+    "lat": 67.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -42.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -42.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -42.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -37.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -37.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -57.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -37.5,
+    "lat": -52.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -37.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -17.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -12.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": -2.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -37.5,
+    "lat": 62.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -37.5,
+    "lat": 67.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -37.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -37.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -37.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -32.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -32.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -32.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -32.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -32.5,
+    "lat": -57.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -32.5,
+    "lat": -52.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -32.5,
+    "lat": -7.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -32.5,
+    "lat": -2.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -32.5,
+    "lat": 37.5,
+    "tz": "Atlantic/Azores"
+  },
+  {
+    "lon": -32.5,
+    "lat": 67.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -32.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -32.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -32.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -27.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -27.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -27.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -27.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -27.5,
+    "lat": -57.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -27.5,
+    "lat": -22.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -27.5,
+    "lat": 2.5,
+    "tz": "America/Noronha"
+  },
+  {
+    "lon": -27.5,
+    "lat": 17.5,
+    "tz": "Atlantic/Cape_Verde"
+  },
+  {
+    "lon": -27.5,
+    "lat": 37.5,
+    "tz": "Atlantic/Azores"
+  },
+  {
+    "lon": -27.5,
+    "lat": 67.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -27.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -27.5,
+    "lat": 77.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -27.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -22.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": -22.5,
+    "lat": -82.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -22.5,
+    "lat": -77.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -22.5,
+    "lat": -72.5,
+    "tz": "America/Sao_Paulo"
+  },
+  {
+    "lon": -22.5,
+    "lat": 12.5,
+    "tz": "Atlantic/Cape_Verde"
+  },
+  {
+    "lon": -22.5,
+    "lat": 17.5,
+    "tz": "Atlantic/Cape_Verde"
+  },
+  {
+    "lon": -22.5,
+    "lat": 37.5,
+    "tz": "Atlantic/Azores"
+  },
+  {
+    "lon": -22.5,
+    "lat": 62.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -22.5,
+    "lat": 67.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -22.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -22.5,
+    "lat": 77.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -22.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -17.5,
+    "lat": -87.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -17.5,
+    "lat": -82.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -17.5,
+    "lat": -77.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -17.5,
+    "lat": -72.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -17.5,
+    "lat": 12.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -17.5,
+    "lat": 17.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -17.5,
+    "lat": 22.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -17.5,
+    "lat": 27.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -17.5,
+    "lat": 32.5,
+    "tz": "Europe/Lisbon"
+  },
+  {
+    "lon": -17.5,
+    "lat": 62.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -17.5,
+    "lat": 67.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -17.5,
+    "lat": 72.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -17.5,
+    "lat": 77.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -17.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -12.5,
+    "lat": -87.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -12.5,
+    "lat": -82.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -12.5,
+    "lat": -77.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -12.5,
+    "lat": -72.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -12.5,
+    "lat": -67.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -12.5,
+    "lat": -42.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": -37.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": -7.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 7.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 12.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 17.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 22.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -12.5,
+    "lat": 27.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -12.5,
+    "lat": 32.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -12.5,
+    "lat": 52.5,
+    "tz": "Europe/Dublin"
+  },
+  {
+    "lon": -12.5,
+    "lat": 57.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": -12.5,
+    "lat": 62.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 67.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 77.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -12.5,
+    "lat": 82.5,
+    "tz": "America/Nuuk"
+  },
+  {
+    "lon": -7.5,
+    "lat": -87.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -7.5,
+    "lat": -82.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -7.5,
+    "lat": -77.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -7.5,
+    "lat": -72.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -7.5,
+    "lat": -67.5,
+    "tz": "Etc/UTC"
+  },
+  {
+    "lon": -7.5,
+    "lat": -42.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": -17.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": 2.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": 7.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": 12.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": 17.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": 22.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -7.5,
+    "lat": 27.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -7.5,
+    "lat": 32.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -7.5,
+    "lat": 37.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": -7.5,
+    "lat": 42.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": -7.5,
+    "lat": 47.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": -7.5,
+    "lat": 52.5,
+    "tz": "Europe/Dublin"
+  },
+  {
+    "lon": -7.5,
+    "lat": 57.5,
+    "tz": "Europe/Dublin"
+  },
+  {
+    "lon": -7.5,
+    "lat": 62.5,
+    "tz": "Europe/Lisbon"
+  },
+  {
+    "lon": -7.5,
+    "lat": 72.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": -2.5,
+    "lat": -87.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": -2.5,
+    "lat": -82.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": -2.5,
+    "lat": -77.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": -2.5,
+    "lat": -72.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": -2.5,
+    "lat": -67.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": -2.5,
+    "lat": 2.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -2.5,
+    "lat": 7.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -2.5,
+    "lat": 12.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -2.5,
+    "lat": 17.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -2.5,
+    "lat": 22.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -2.5,
+    "lat": 27.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": -2.5,
+    "lat": 32.5,
+    "tz": "Africa/Casablanca"
+  },
+  {
+    "lon": -2.5,
+    "lat": 37.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": -2.5,
+    "lat": 42.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": -2.5,
+    "lat": 47.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": -2.5,
+    "lat": 52.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": -2.5,
+    "lat": 57.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": -2.5,
+    "lat": 62.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": 92.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 92.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 92.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 92.5,
+    "lat": -72.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 92.5,
+    "lat": -67.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 92.5,
+    "lat": -62.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 92.5,
+    "lat": 7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 12.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 92.5,
+    "lat": 17.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 92.5,
+    "lat": 22.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 92.5,
+    "lat": 27.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 92.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 92.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 92.5,
+    "lat": 42.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 47.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 52.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 57.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 92.5,
+    "lat": 82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 97.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 97.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 97.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 97.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 97.5,
+    "lat": -62.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 97.5,
+    "lat": -12.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 97.5,
+    "lat": -2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 7.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 97.5,
+    "lat": 12.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 97.5,
+    "lat": 17.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 97.5,
+    "lat": 22.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 97.5,
+    "lat": 27.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 97.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 97.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 97.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 97.5,
+    "lat": 47.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 52.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 57.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 97.5,
+    "lat": 82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 102.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 102.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 102.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": -62.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": -7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": -2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 12.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 17.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 22.5,
+    "tz": "Asia/Yangon"
+  },
+  {
+    "lon": 102.5,
+    "lat": 27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": 47.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": 52.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 102.5,
+    "lat": 57.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 102.5,
+    "lat": 82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 107.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 107.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 107.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": -62.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": -12.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": -7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": -2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": 2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": 7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": 12.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": 17.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": 22.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 107.5,
+    "lat": 27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 107.5,
+    "lat": 47.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 107.5,
+    "lat": 52.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 107.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 107.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 107.5,
+    "lat": 67.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 107.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 107.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 112.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -62.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -22.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": -7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 112.5,
+    "lat": -2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 112.5,
+    "lat": 2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 112.5,
+    "lat": 7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 112.5,
+    "lat": 12.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 112.5,
+    "lat": 17.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": 22.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": 27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 112.5,
+    "lat": 47.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 112.5,
+    "lat": 52.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 112.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 112.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 112.5,
+    "lat": 67.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 112.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 112.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 117.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -62.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -22.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -17.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -12.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": -7.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 117.5,
+    "lat": -2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 117.5,
+    "lat": 2.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 117.5,
+    "lat": 7.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 12.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 17.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 22.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 117.5,
+    "lat": 47.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 117.5,
+    "lat": 52.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 117.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 117.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 117.5,
+    "lat": 67.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 117.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -62.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -27.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -22.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -17.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -12.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": -7.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": -2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 2.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": 7.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": 12.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": 17.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": 22.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 27.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 32.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 37.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 42.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 47.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 122.5,
+    "lat": 52.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 67.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 122.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 127.5,
+    "lat": -32.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 127.5,
+    "lat": -27.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 127.5,
+    "lat": -22.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -17.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -12.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": -7.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": -2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 7.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": 12.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 127.5,
+    "lat": 22.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 27.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 32.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 37.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 42.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 47.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 52.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 67.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 127.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 132.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 132.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 132.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 132.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 132.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 132.5,
+    "lat": -37.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 132.5,
+    "lat": -32.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 132.5,
+    "lat": -27.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 132.5,
+    "lat": -22.5,
+    "tz": "Australia/Darwin"
+  },
+  {
+    "lon": 132.5,
+    "lat": -17.5,
+    "tz": "Australia/Darwin"
+  },
+  {
+    "lon": 132.5,
+    "lat": -12.5,
+    "tz": "Australia/Darwin"
+  },
+  {
+    "lon": 132.5,
+    "lat": -7.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": -2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 7.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 22.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 27.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 32.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 37.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 42.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 47.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 52.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 67.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 132.5,
+    "lat": 77.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 137.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 137.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 137.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 137.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 137.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": -37.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 137.5,
+    "lat": -32.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 137.5,
+    "lat": -27.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 137.5,
+    "lat": -22.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": -17.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": -12.5,
+    "tz": "Australia/Darwin"
+  },
+  {
+    "lon": 137.5,
+    "lat": -7.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": -2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 7.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": 12.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": 22.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 32.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 37.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 42.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 47.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": 52.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 137.5,
+    "lat": 57.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 62.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 67.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 137.5,
+    "lat": 72.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 137.5,
+    "lat": 77.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 142.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 142.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 142.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 142.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 142.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": -42.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 142.5,
+    "lat": -37.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 142.5,
+    "lat": -32.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 142.5,
+    "lat": -27.5,
+    "tz": "Australia/Adelaide"
+  },
+  {
+    "lon": 142.5,
+    "lat": -22.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": -17.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": -12.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": -7.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": -2.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": 7.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": 12.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": 17.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": 22.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": 27.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": 32.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": 37.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": 42.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 142.5,
+    "lat": 47.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 142.5,
+    "lat": 52.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 142.5,
+    "lat": 57.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 142.5,
+    "lat": 62.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 142.5,
+    "lat": 67.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 142.5,
+    "lat": 72.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 142.5,
+    "lat": 77.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 147.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 147.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 147.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 147.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 147.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 147.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": -42.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 147.5,
+    "lat": -37.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 147.5,
+    "lat": -32.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 147.5,
+    "lat": -27.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": -22.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": -17.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": -12.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": -7.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": -2.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": 7.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": 12.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": 17.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": 22.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 147.5,
+    "lat": 42.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 147.5,
+    "lat": 47.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 147.5,
+    "lat": 57.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 147.5,
+    "lat": 62.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 147.5,
+    "lat": 67.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 147.5,
+    "lat": 72.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 147.5,
+    "lat": 77.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 152.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 152.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 152.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 152.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 152.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 152.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 152.5,
+    "lat": -37.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 152.5,
+    "lat": -32.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 152.5,
+    "lat": -27.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 152.5,
+    "lat": -22.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 152.5,
+    "lat": -17.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 152.5,
+    "lat": -12.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 152.5,
+    "lat": -7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": -2.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 2.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 22.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 152.5,
+    "lat": 47.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 52.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 57.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 62.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 67.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 72.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 152.5,
+    "lat": 77.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 157.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 157.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 157.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 157.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 157.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 157.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 157.5,
+    "lat": -57.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 157.5,
+    "lat": -52.5,
+    "tz": "Australia/Sydney"
+  },
+  {
+    "lon": 157.5,
+    "lat": -32.5,
+    "tz": "Australia/Lord_Howe"
+  },
+  {
+    "lon": 157.5,
+    "lat": -22.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": -17.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": -12.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": -7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": -2.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 2.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 47.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 52.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 57.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 62.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 67.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 72.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 157.5,
+    "lat": 77.5,
+    "tz": "Asia/Tokyo"
+  },
+  {
+    "lon": 162.5,
+    "lat": -87.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 162.5,
+    "lat": -82.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 162.5,
+    "lat": -77.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 162.5,
+    "lat": -72.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 162.5,
+    "lat": -67.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 162.5,
+    "lat": -62.5,
+    "tz": "Australia/Brisbane"
+  },
+  {
+    "lon": 162.5,
+    "lat": -22.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": -17.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": -12.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": -7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": 7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": 12.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 162.5,
+    "lat": 52.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 162.5,
+    "lat": 57.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 162.5,
+    "lat": 62.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": 67.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 162.5,
+    "lat": 72.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 167.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -67.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -52.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -47.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -42.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 167.5,
+    "lat": -27.5,
+    "tz": "Pacific/Norfolk"
+  },
+  {
+    "lon": 167.5,
+    "lat": -22.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 167.5,
+    "lat": -17.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 167.5,
+    "lat": -12.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 167.5,
+    "lat": -7.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 167.5,
+    "lat": -2.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 2.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 7.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 12.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 17.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 52.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 57.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 62.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 67.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 167.5,
+    "lat": 72.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -67.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -47.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -42.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -37.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -32.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 172.5,
+    "lat": -22.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 172.5,
+    "lat": -17.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 172.5,
+    "lat": -12.5,
+    "tz": "Asia/Sakhalin"
+  },
+  {
+    "lon": 172.5,
+    "lat": -2.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 2.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 7.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 12.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 52.5,
+    "tz": "America/Adak"
+  },
+  {
+    "lon": 172.5,
+    "lat": 57.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 62.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 67.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 172.5,
+    "lat": 72.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": -87.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -82.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -77.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -72.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -67.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -47.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -42.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -37.5,
+    "tz": "Pacific/Auckland"
+  },
+  {
+    "lon": 177.5,
+    "lat": -17.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": -12.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": -7.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": -2.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": 52.5,
+    "tz": "America/Adak"
+  },
+  {
+    "lon": 177.5,
+    "lat": 62.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": 67.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 177.5,
+    "lat": 72.5,
+    "tz": "Pacific/Fiji"
+  },
+  {
+    "lon": 2.5,
+    "lat": -87.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 2.5,
+    "lat": -82.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 2.5,
+    "lat": -77.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 2.5,
+    "lat": -72.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 2.5,
+    "lat": -67.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 2.5,
+    "lat": 7.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": 2.5,
+    "lat": 12.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": 2.5,
+    "lat": 17.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": 2.5,
+    "lat": 22.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": 2.5,
+    "lat": 27.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 2.5,
+    "lat": 32.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 2.5,
+    "lat": 37.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 2.5,
+    "lat": 42.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 2.5,
+    "lat": 47.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 2.5,
+    "lat": 52.5,
+    "tz": "Europe/London"
+  },
+  {
+    "lon": 2.5,
+    "lat": 57.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 2.5,
+    "lat": 62.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": -87.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 7.5,
+    "lat": -82.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 7.5,
+    "lat": -77.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 7.5,
+    "lat": -72.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 7.5,
+    "lat": -67.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 7.5,
+    "lat": -2.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": 7.5,
+    "lat": 2.5,
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "lon": 7.5,
+    "lat": 7.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 7.5,
+    "lat": 12.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 7.5,
+    "lat": 17.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 7.5,
+    "lat": 22.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 7.5,
+    "lat": 27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 7.5,
+    "lat": 32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 7.5,
+    "lat": 37.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": 42.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": 47.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": 52.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": 57.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": 62.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 7.5,
+    "lat": 77.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": -87.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 12.5,
+    "lat": -82.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 12.5,
+    "lat": -77.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 12.5,
+    "lat": -72.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 12.5,
+    "lat": -67.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 12.5,
+    "lat": -27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 12.5,
+    "lat": -22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 12.5,
+    "lat": -17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 12.5,
+    "lat": -12.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": -7.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": -2.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": 2.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": 7.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": 12.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": 17.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 12.5,
+    "lat": 22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 12.5,
+    "lat": 27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 12.5,
+    "lat": 32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 12.5,
+    "lat": 37.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 42.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 47.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 52.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 57.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 62.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 67.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 77.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 12.5,
+    "lat": 82.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 17.5,
+    "lat": -87.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 17.5,
+    "lat": -82.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 17.5,
+    "lat": -77.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 17.5,
+    "lat": -72.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 17.5,
+    "lat": -67.5,
+    "tz": "Antarctica/Troll"
+  },
+  {
+    "lon": 17.5,
+    "lat": -37.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": -32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": -27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": -22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": -17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": -12.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 17.5,
+    "lat": -7.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": -2.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 17.5,
+    "lat": 2.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 17.5,
+    "lat": 7.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 17.5,
+    "lat": 12.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 17.5,
+    "lat": 17.5,
+    "tz": "Africa/Lagos"
+  },
+  {
+    "lon": 17.5,
+    "lat": 22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": 27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": 32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 17.5,
+    "lat": 37.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 17.5,
+    "lat": 42.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 17.5,
+    "lat": 47.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 17.5,
+    "lat": 52.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 17.5,
+    "lat": 57.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 17.5,
+    "lat": 62.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 17.5,
+    "lat": 67.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 17.5,
+    "lat": 72.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 17.5,
+    "lat": 77.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 17.5,
+    "lat": 82.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 22.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 22.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 22.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 22.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 22.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 22.5,
+    "lat": -37.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -12.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -7.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": -2.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": 2.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": 7.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": 12.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": 17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 22.5,
+    "lat": 22.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 22.5,
+    "lat": 27.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 22.5,
+    "lat": 32.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 37.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 42.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 47.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 52.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 57.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 62.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 67.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 22.5,
+    "lat": 72.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 22.5,
+    "lat": 77.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 22.5,
+    "lat": 82.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 27.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": -32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": -27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": -22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": -17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": -12.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": -7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": -2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": 2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 27.5,
+    "lat": 7.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": 12.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": 17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 27.5,
+    "lat": 22.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 27.5,
+    "lat": 27.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 27.5,
+    "lat": 32.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 37.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 42.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 47.5,
+    "tz": "Europe/Chisinau"
+  },
+  {
+    "lon": 27.5,
+    "lat": 52.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 57.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 62.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 67.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 72.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 27.5,
+    "lat": 77.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 27.5,
+    "lat": 82.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 32.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -32.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 32.5,
+    "lat": -27.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 32.5,
+    "lat": -22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 32.5,
+    "lat": -17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 32.5,
+    "lat": -12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": -2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": 2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": 7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": 12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": 17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 32.5,
+    "lat": 22.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 32.5,
+    "lat": 27.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 32.5,
+    "lat": 32.5,
+    "tz": "Asia/Gaza"
+  },
+  {
+    "lon": 32.5,
+    "lat": 37.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 32.5,
+    "lat": 42.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 32.5,
+    "lat": 47.5,
+    "tz": "Europe/Chisinau"
+  },
+  {
+    "lon": 32.5,
+    "lat": 52.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 32.5,
+    "lat": 57.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 32.5,
+    "lat": 62.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 32.5,
+    "lat": 67.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 32.5,
+    "lat": 72.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 32.5,
+    "lat": 77.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 32.5,
+    "lat": 82.5,
+    "tz": "Europe/Paris"
+  },
+  {
+    "lon": 37.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -47.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 37.5,
+    "lat": -22.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 37.5,
+    "lat": -17.5,
+    "tz": "Africa/Johannesburg"
+  },
+  {
+    "lon": 37.5,
+    "lat": -12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": -2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 22.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 37.5,
+    "lat": 27.5,
+    "tz": "Africa/Cairo"
+  },
+  {
+    "lon": 37.5,
+    "lat": 32.5,
+    "tz": "Asia/Gaza"
+  },
+  {
+    "lon": 37.5,
+    "lat": 37.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 42.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 47.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 37.5,
+    "lat": 52.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 37.5,
+    "lat": 57.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 37.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -27.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -22.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": -2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 22.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 27.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 32.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 37.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 42.5,
+    "lat": 42.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 47.5,
+    "tz": "Europe/Athens"
+  },
+  {
+    "lon": 42.5,
+    "lat": 52.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 57.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 42.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 47.5,
+    "lat": -27.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -22.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": -7.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 47.5,
+    "lat": 2.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 22.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 27.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 47.5,
+    "lat": 32.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 47.5,
+    "lat": 37.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 47.5,
+    "lat": 42.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 47.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 52.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 57.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 47.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 52.5,
+    "lat": -17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": -7.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 52.5,
+    "lat": -2.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 52.5,
+    "lat": 7.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 12.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 22.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 27.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 52.5,
+    "lat": 32.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 52.5,
+    "lat": 37.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 52.5,
+    "lat": 42.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 52.5,
+    "lat": 47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 52.5,
+    "lat": 52.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 57.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 52.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -87.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": -22.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 57.5,
+    "lat": -17.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 57.5,
+    "lat": -12.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 57.5,
+    "lat": -7.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 57.5,
+    "lat": -2.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 57.5,
+    "lat": 17.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": 22.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": 27.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 57.5,
+    "lat": 32.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 57.5,
+    "lat": 37.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 57.5,
+    "lat": 42.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 57.5,
+    "lat": 47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 57.5,
+    "lat": 52.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 57.5,
+    "lat": 57.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 57.5,
+    "lat": 62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": 72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": 77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 57.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 62.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": -72.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": -67.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": -62.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": -22.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 62.5,
+    "lat": -17.5,
+    "tz": "Asia/Dubai"
+  },
+  {
+    "lon": 62.5,
+    "lat": 22.5,
+    "tz": "Asia/Tehran"
+  },
+  {
+    "lon": 62.5,
+    "lat": 27.5,
+    "tz": "Asia/Kabul"
+  },
+  {
+    "lon": 62.5,
+    "lat": 32.5,
+    "tz": "Asia/Kabul"
+  },
+  {
+    "lon": 62.5,
+    "lat": 37.5,
+    "tz": "Asia/Kabul"
+  },
+  {
+    "lon": 62.5,
+    "lat": 42.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": 47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": 52.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": 57.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 62.5,
+    "lat": 62.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 62.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 62.5,
+    "lat": 72.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 62.5,
+    "lat": 77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 62.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 67.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": -72.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": -67.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": -52.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": -47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": 22.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 67.5,
+    "lat": 27.5,
+    "tz": "Asia/Kabul"
+  },
+  {
+    "lon": 67.5,
+    "lat": 32.5,
+    "tz": "Asia/Kabul"
+  },
+  {
+    "lon": 67.5,
+    "lat": 37.5,
+    "tz": "Asia/Dhaka"
+  },
+  {
+    "lon": 67.5,
+    "lat": 42.5,
+    "tz": "Asia/Dhaka"
+  },
+  {
+    "lon": 67.5,
+    "lat": 47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": 52.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": 57.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": 62.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": 67.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 67.5,
+    "lat": 72.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 67.5,
+    "lat": 77.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 67.5,
+    "lat": 82.5,
+    "tz": "Europe/Moscow"
+  },
+  {
+    "lon": 72.5,
+    "lat": -87.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": -82.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": -77.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": -72.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": -67.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": -47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": -7.5,
+    "tz": "Asia/Dhaka"
+  },
+  {
+    "lon": 72.5,
+    "lat": -2.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": 2.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": 7.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 72.5,
+    "lat": 12.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 72.5,
+    "lat": 17.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 72.5,
+    "lat": 22.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 72.5,
+    "lat": 27.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 72.5,
+    "lat": 32.5,
+    "tz": "Asia/Kabul"
+  },
+  {
+    "lon": 72.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 72.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 72.5,
+    "lat": 47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": 52.5,
+    "tz": "Asia/Dhaka"
+  },
+  {
+    "lon": 72.5,
+    "lat": 57.5,
+    "tz": "Asia/Dhaka"
+  },
+  {
+    "lon": 72.5,
+    "lat": 62.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": 67.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": 72.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 72.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": -87.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": -82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": -77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": -72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": -67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": -37.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 77.5,
+    "lat": 7.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 77.5,
+    "lat": 12.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 77.5,
+    "lat": 17.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 77.5,
+    "lat": 22.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 77.5,
+    "lat": 27.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 77.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 77.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 77.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 77.5,
+    "lat": 47.5,
+    "tz": "Asia/Karachi"
+  },
+  {
+    "lon": 77.5,
+    "lat": 52.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": 57.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": 62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": 67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": 72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 77.5,
+    "lat": 82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": -87.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": -82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": -77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": -72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": -67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 7.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 82.5,
+    "lat": 12.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 82.5,
+    "lat": 17.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 82.5,
+    "lat": 22.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 82.5,
+    "lat": 27.5,
+    "tz": "Asia/Kathmandu"
+  },
+  {
+    "lon": 82.5,
+    "lat": 32.5,
+    "tz": "Asia/Kathmandu"
+  },
+  {
+    "lon": 82.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 82.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 82.5,
+    "lat": 47.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 52.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 57.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 82.5,
+    "lat": 82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": -87.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": -82.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": -77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": -72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": -67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": -62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 17.5,
+    "tz": "Asia/Kolkata"
+  },
+  {
+    "lon": 87.5,
+    "lat": 22.5,
+    "tz": "Asia/Dhaka"
+  },
+  {
+    "lon": 87.5,
+    "lat": 27.5,
+    "tz": "Asia/Kathmandu"
+  },
+  {
+    "lon": 87.5,
+    "lat": 32.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 87.5,
+    "lat": 37.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 87.5,
+    "lat": 42.5,
+    "tz": "Asia/Manila"
+  },
+  {
+    "lon": 87.5,
+    "lat": 47.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 52.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 57.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 62.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 67.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 72.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 77.5,
+    "tz": "Asia/Jakarta"
+  },
+  {
+    "lon": 87.5,
+    "lat": 82.5,
+    "tz": "Asia/Jakarta"
+  }
+]
